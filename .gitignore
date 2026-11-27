@@ -27,3 +27,5 @@ data.json
 # Local AI collaboration notes, not part of the plugin
 .agents/
 .learnings/
+# 小红书卡片渲染产物（render-edge.mjs 可重建）
+/docs/marketing/xiaohongshu/output/
